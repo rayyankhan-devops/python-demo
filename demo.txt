@@ -1,0 +1,3 @@
+unstage -> U -> git init k baad file bnain ya commit krne k baad h file bnai
+staged -> git add ksi b file ko 
+commited -> git commit krne k baad 
