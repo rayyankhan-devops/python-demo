@@ -8,3 +8,5 @@ print("1. Introduction to Rasa CloudOps")
 print("2. Setting up Rasa CloudOps environment")
 print("3. Deploying Rasa applications to the cloud")
 print("This script demonstrates how to use Rasa CloudOps for deploying and managing Rasa applications in the cloud.")
+
+this is my new funtion
